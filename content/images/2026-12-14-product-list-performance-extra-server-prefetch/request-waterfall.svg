@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" role="img" aria-label="상품 목록 첫 진입 시 LCP 이미지 요청까지의 요청 워터폴 비교. 개선 전에는 목록이 없는 SSR HTML 도착, JS 다운로드와 하이드레이션, 클라이언트 세션 확인, 목록 API 요청이 직렬로 이어져 4,930ms에 LCP 이미지를 요청했고 LCP는 6,012ms였다. 개선 후에는 서버 컴포넌트가 proxy 세션 헤더를 읽고 fetchInfiniteQuery로 첫 페이지를 prefetch한 뒤 카드 20장이 SSR된 HTML을 보내, 669ms에 LCP 이미지를 요청하고 LCP가 2,116ms가 되었다."><title>상품 목록 첫 진입 시 LCP 이미지 요청까지의 요청 워터폴 비교. 개선 전에는 목록이 없는 SSR HTML 도착, JS 다운로드와 하이드레이션, 클라이언트 세션 확인, 목록 API 요청이 직렬로 이어져 4,930ms에 LCP 이미지를 요청했고 LCP는 6,012ms였다. 개선 후에는 서버 컴포넌트가 proxy 세션 헤더를 읽고 fetchInfiniteQuery로 첫 페이지를 prefetch한 뒤 카드 20장이 SSR된 HTML을 보내, 669ms에 LCP 이미지를 요청하고 LCP가 2,116ms가 되었다.</title>
+<defs><marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#b0b8c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="329" rx="16" fill="#ffffff" stroke="#e5e8eb"/>
+<text x="24" y="40" font-size="13" fill="#191f28" font-weight="700">개선 전</text>
+<rect x="24" y="54" width="128" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="88" y="81" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">SSR HTML 도착</text>
+<text x="88" y="99" font-size="11" fill="#4e5968" text-anchor="middle">목록 미포함</text>
+<line x1="154" y1="85" x2="170" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="174" y="54" width="128" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="238" y="81" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">JS 다운로드</text>
+<text x="238" y="99" font-size="11" fill="#4e5968" text-anchor="middle">하이드레이션</text>
+<line x1="304" y1="85" x2="320" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="324" y="54" width="128" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="388" y="81" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">세션 확인</text>
+<text x="388" y="99" font-size="11" fill="#4e5968" text-anchor="middle">GET /auth/session</text>
+<line x1="454" y1="85" x2="470" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="474" y="54" width="128" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="538" y="81" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">목록 API</text>
+<text x="538" y="99" font-size="11" fill="#4e5968" text-anchor="middle">첫 페이지 size=20</text>
+<line x1="604" y1="85" x2="620" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="624" y="54" width="112" height="62" rx="10" fill="#fff4e5" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="680" y="81" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">LCP 이미지 요청</text>
+<text x="680" y="99" font-size="12" fill="#c46a00" font-weight="700" text-anchor="middle">4,930ms</text>
+<text x="24" y="146" font-size="11.5" fill="#4e5968">Resource load delay: 요청 워터폴 3단계를 직렬로 대기 · LCP <tspan font-weight="700" fill="#c46a00">6,012ms</tspan></text>
+<line x1="24" y1="170" x2="736" y2="170" stroke="#f2f4f6" stroke-width="1.5"/>
+<text x="24" y="204" font-size="13" fill="#191f28" font-weight="700">개선 후</text>
+<rect x="24" y="218" width="244" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="146" y="245" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">서버 컴포넌트: proxy 세션 헤더 읽기</text>
+<text x="146" y="263" font-size="11" fill="#4e5968" text-anchor="middle">+ fetchInfiniteQuery로 prefetch</text>
+<line x1="270" y1="249" x2="290" y2="249" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="294" y="218" width="244" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="416" y="245" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">SSR HTML 도착</text>
+<text x="416" y="263" font-size="11" fill="#4e5968" text-anchor="middle">카드 20장 포함 · TTFB 185ms</text>
+<line x1="540" y1="249" x2="560" y2="249" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="564" y="218" width="172" height="62" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="1.5"/>
+<text x="650" y="245" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">LCP 이미지 요청</text>
+<text x="650" y="263" font-size="12" fill="#1b64da" font-weight="700" text-anchor="middle">669ms</text>
+<text x="24" y="310" font-size="11.5" fill="#4e5968">초기 HTML에서 LCP 이미지 URL 발견 · LCP <tspan font-weight="700" fill="#1b64da">2,116ms</tspan></text>
+</svg>

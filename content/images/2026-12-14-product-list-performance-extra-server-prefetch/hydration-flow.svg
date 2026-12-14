@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" role="img" aria-label="서버 prefetch와 하이드레이션 흐름. 서버 컴포넌트는 요청 단위로 QueryClient를 생성하고 fetchInfiniteQuery로 조건 없는 첫 페이지를 prefetch한 뒤 dehydrate로 캐시 상태를 직렬화한다. 직렬화된 상태는 RSC payload로 전달되고, 클라이언트의 HydrationBoundary가 QueryCache에 hydrate한다. useInfiniteQuery가 동일한 쿼리 키를 구독해 캐시 히트가 나고, staleTime 5분으로 refetch를 생략한다. 다음 페이지는 fetchNextPage로 클라이언트에서 요청한다. queryKey, PAGE_SIZE, initialPageParam, getNextPageParam은 공용 모듈에서 공유한다."><title>서버 prefetch와 하이드레이션 흐름. 서버 컴포넌트는 요청 단위로 QueryClient를 생성하고 fetchInfiniteQuery로 조건 없는 첫 페이지를 prefetch한 뒤 dehydrate로 캐시 상태를 직렬화한다. 직렬화된 상태는 RSC payload로 전달되고, 클라이언트의 HydrationBoundary가 QueryCache에 hydrate한다. useInfiniteQuery가 동일한 쿼리 키를 구독해 캐시 히트가 나고, staleTime 5분으로 refetch를 생략한다. 다음 페이지는 fetchNextPage로 클라이언트에서 요청한다. queryKey, PAGE_SIZE, initialPageParam, getNextPageParam은 공용 모듈에서 공유한다.</title>
+<defs><marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#b0b8c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="339" rx="16" fill="#ffffff" stroke="#e5e8eb"/>
+<text x="192" y="40" font-size="13" fill="#191f28" font-weight="700" text-anchor="middle">① 서버 컴포넌트 (요청 단위)</text>
+<text x="568" y="40" font-size="13" fill="#191f28" font-weight="700" text-anchor="middle">② 클라이언트</text>
+<rect x="48" y="56" width="288" height="50" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="192" y="86" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">요청 단위 QueryClient 생성</text>
+<line x1="192" y1="108" x2="192" y2="122" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="48" y="126" width="288" height="58" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="1.5"/>
+<text x="192" y="151" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">fetchInfiniteQuery로 첫 페이지 prefetch</text>
+<text x="192" y="170" font-size="11" fill="#1b64da" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace">["personal-recommendations", {}]</text>
+<line x1="192" y1="186" x2="192" y2="200" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="48" y="204" width="288" height="50" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="192" y="234" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">dehydrate로 캐시 상태 직렬화</text>
+<path d="M338 229 C 372 229, 384 81, 418 81" fill="none" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<text x="370" y="148" font-size="11" fill="#8b95a1" text-anchor="end">RSC</text>
+<text x="370" y="162" font-size="11" fill="#8b95a1" text-anchor="end">payload</text>
+<rect x="424" y="56" width="288" height="50" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="568" y="86" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">HydrationBoundary가 QueryCache에 hydrate</text>
+<line x1="568" y1="108" x2="568" y2="122" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="424" y="126" width="288" height="58" rx="10" fill="#e8f3ff" stroke="#3182f6" stroke-width="1.5"/>
+<text x="568" y="151" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">useInfiniteQuery가 동일 쿼리 키 구독</text>
+<text x="568" y="170" font-size="11" fill="#1b64da" text-anchor="middle">캐시 히트 · staleTime 5분으로 refetch 생략</text>
+<line x1="568" y1="186" x2="568" y2="200" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="424" y="204" width="288" height="50" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="568" y="234" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">다음 페이지는 fetchNextPage로 클라이언트 요청</text>
+<rect x="48" y="276" width="664" height="42" rx="10" fill="#f2f4f6"/>
+<text x="380" y="302" font-size="11.5" fill="#4e5968" text-anchor="middle">공용 모듈에서 queryKey · PAGE_SIZE · initialPageParam · getNextPageParam을 서버와 클라이언트가 공유</text>
+</svg>
