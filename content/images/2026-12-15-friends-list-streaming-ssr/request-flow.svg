@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" role="img" aria-label="친구 목록 요청 흐름 비교. 개선 전에는 친구가 없는 정적 HTML이 도착해 첫 화면이 표시되고, 약 50ms 뒤 브라우저가 친구 API를 요청해 느린 회선을 왕복하는 약 616ms를 기다린 뒤 목록이 표시되어 화면 공백이 687ms였다. 개선 후에는 Next.js 서버가 백엔드에서 친구를 조회하고, 화면 틀과 친구 20명이 같은 응답으로 이어서 도착해 첫 화면과 목록이 동시에 표시되며 화면 공백이 약 0ms가 되었다."><title>친구 목록 요청 흐름 비교. 개선 전에는 친구가 없는 정적 HTML이 도착해 첫 화면이 표시되고, 약 50ms 뒤 브라우저가 친구 API를 요청해 느린 회선을 왕복하는 약 616ms를 기다린 뒤 목록이 표시되어 화면 공백이 687ms였다. 개선 후에는 Next.js 서버가 백엔드에서 친구를 조회하고, 화면 틀과 친구 20명이 같은 응답으로 이어서 도착해 첫 화면과 목록이 동시에 표시되며 화면 공백이 약 0ms가 되었다.</title>
+<defs><marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#b0b8c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="339" rx="16" fill="#ffffff" stroke="#e5e8eb"/>
+<text x="24" y="40" font-size="13" fill="#191f28" font-weight="700">개선 전</text>
+<rect x="24" y="54" width="120" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="84.0" y="81.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">HTML 도착</text>
+<text x="84.0" y="99.0" font-size="11" fill="#4e5968" text-anchor="middle">친구 없음</text>
+<line x1="147" y1="85" x2="167" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="172" y="54" width="120" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="232.0" y="81.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">첫 화면 표시</text>
+<text x="232.0" y="99.0" font-size="11" fill="#4e5968" text-anchor="middle">제목 · 탭 · 스켈레톤</text>
+<line x1="295" y1="85" x2="315" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="320" y="54" width="120" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="380.0" y="81.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">친구 API 요청</text>
+<text x="380.0" y="99.0" font-size="11" fill="#4e5968" text-anchor="middle">약 50ms 뒤</text>
+<line x1="443" y1="85" x2="463" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="468" y="54" width="120" height="62" rx="10" fill="#ffeced" stroke="#ffc9cd" stroke-width="1.5"/>
+<text x="528.0" y="81.0" font-size="12" fill="#d22030" font-weight="600" text-anchor="middle">응답 대기</text>
+<text x="528.0" y="99.0" font-size="11" fill="#d22030" text-anchor="middle">느린 회선 약 616ms</text>
+<line x1="591" y1="85" x2="611" y2="85" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="616" y="54" width="120" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="676.0" y="81.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">목록 표시</text>
+<text x="676.0" y="99.0" font-size="11" fill="#4e5968" text-anchor="middle">3,161ms</text>
+<path d="M232 126V136H676V126" fill="none" stroke="#f04452" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="454" y="156" font-size="12.5" fill="#d22030" font-weight="700" text-anchor="middle">화면 공백 687ms</text>
+<line x1="24" y1="178" x2="736" y2="178" stroke="#f2f4f6" stroke-width="1.5"/>
+<text x="24" y="212" font-size="13" fill="#191f28" font-weight="700">개선 후</text>
+<rect x="24" y="226" width="212" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="130.0" y="253.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">Next.js 서버가 친구 조회</text>
+<text x="130.0" y="271.0" font-size="11" fill="#4e5968" text-anchor="middle">서버 ↔ 백엔드, 느린 회선 밖</text>
+<line x1="239" y1="257" x2="261" y2="257" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="266" y="226" width="212" height="62" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="372.0" y="253.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">HTML 도착</text>
+<text x="372.0" y="271.0" font-size="11" fill="#4e5968" text-anchor="middle">화면 틀, 이어서 친구 20명</text>
+<line x1="481" y1="257" x2="503" y2="257" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<rect x="508" y="226" width="228" height="62" rx="10" fill="#3182f6" stroke="#3182f6" stroke-width="1.5"/>
+<text x="622.0" y="253.0" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">첫 화면과 목록이 함께 표시</text>
+<text x="622.0" y="271.0" font-size="11" fill="#ffffff" text-anchor="middle">2,391ms</text>
+<text x="622" y="312" font-size="12.5" fill="#1b64da" font-weight="700" text-anchor="middle">화면 공백 약 0ms</text>
+<text x="24" y="312" font-size="11.5" fill="#8b95a1">표시 시점에는 동기화 리다이렉트 약 2.3초가 똑같이 포함됨</text>
+</svg>

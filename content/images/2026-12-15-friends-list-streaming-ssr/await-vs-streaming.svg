@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" role="img" aria-label="서버 조회가 느릴 때 응답 순서 비교 개념도. await로 기다리면 서버가 친구 조회를 마칠 때까지 브라우저가 아무것도 받지 못하다가 화면 전체가 한 번에 도착한다. 스트리밍하면 서버가 화면 틀을 먼저 보내고 조회를 계속해, 브라우저는 제목과 탭, 검색창, 스켈레톤을 먼저 보여 주고 조회가 끝나면 목록을 이어서 채운다."><title>서버 조회가 느릴 때 응답 순서 비교 개념도. await로 기다리면 서버가 친구 조회를 마칠 때까지 브라우저가 아무것도 받지 못하다가 화면 전체가 한 번에 도착한다. 스트리밍하면 서버가 화면 틀을 먼저 보내고 조회를 계속해, 브라우저는 제목과 탭, 검색창, 스켈레톤을 먼저 보여 주고 조회가 끝나면 목록을 이어서 채운다.</title>
+<defs><marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#b0b8c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="399" rx="16" fill="#ffffff" stroke="#e5e8eb"/>
+<text x="24" y="40" font-size="13" fill="#191f28" font-weight="700">await로 기다린 뒤 전송</text>
+<text x="24" y="84" font-size="12" fill="#8b95a1" font-weight="600">서버</text>
+<text x="24" y="134" font-size="12" fill="#8b95a1" font-weight="600">브라우저</text>
+<rect x="96" y="62" width="360" height="36" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="276.0" y="84.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">친구 조회</text>
+<rect x="464" y="62" width="124" height="36" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="526.0" y="84.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">화면 전체 전송</text>
+<rect x="96" y="112" width="492" height="36" rx="10" fill="#ffeced" stroke="#ffc9cd" stroke-width="1.5"/>
+<text x="342.0" y="134.0" font-size="12" fill="#d22030" font-weight="600" text-anchor="middle">아무것도 받지 못함</text>
+<rect x="596" y="112" width="140" height="36" rx="10" fill="#3182f6" stroke="#3182f6" stroke-width="1.5"/>
+<text x="666.0" y="134.0" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">화면 전체 표시</text>
+<line x1="24" y1="176" x2="736" y2="176" stroke="#f2f4f6" stroke-width="1.5"/>
+<text x="24" y="212" font-size="13" fill="#191f28" font-weight="700">조회를 시작만 하고 스트리밍</text>
+<text x="24" y="256" font-size="12" fill="#8b95a1" font-weight="600">서버</text>
+<text x="24" y="324" font-size="12" fill="#8b95a1" font-weight="600">브라우저</text>
+<rect x="96" y="226" width="96" height="26" rx="10" fill="#e8f3ff" stroke="#c9e2ff" stroke-width="1.5"/>
+<text x="144.0" y="243.0" font-size="12" fill="#1b64da" font-weight="600" text-anchor="middle">틀 전송</text>
+<rect x="96" y="258" width="360" height="26" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="276.0" y="275.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">친구 조회</text>
+<rect x="464" y="258" width="124" height="26" rx="10" fill="#e8f3ff" stroke="#c9e2ff" stroke-width="1.5"/>
+<text x="526.0" y="275.0" font-size="12" fill="#1b64da" font-weight="600" text-anchor="middle">목록 이어서 전송</text>
+<rect x="96" y="302" width="96" height="36" rx="10" fill="#f9fafb" stroke="#e5e8eb" stroke-width="1.5"/>
+<text x="144.0" y="324.0" font-size="12" fill="#191f28" font-weight="600" text-anchor="middle">대기</text>
+<rect x="200" y="302" width="388" height="36" rx="10" fill="#e8f3ff" stroke="#c9e2ff" stroke-width="1.5"/>
+<text x="394.0" y="324.0" font-size="12" fill="#1b64da" font-weight="600" text-anchor="middle">제목 · 탭 · 검색창 표시, 목록 자리는 스켈레톤</text>
+<rect x="596" y="302" width="140" height="36" rx="10" fill="#3182f6" stroke="#3182f6" stroke-width="1.5"/>
+<text x="666.0" y="324.0" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">목록 표시</text>
+<line x1="96" y1="362" x2="736" y2="362" stroke="#b0b8c1" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+<text x="96" y="382" font-size="11" fill="#8b95a1">시간</text>
+<text x="736" y="382" font-size="11.5" fill="#8b95a1" text-anchor="end">조회가 느린 상황을 그린 개념도 (실측 비율 아님)</text>
+</svg>
