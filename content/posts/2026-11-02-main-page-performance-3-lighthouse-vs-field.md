@@ -1,5 +1,5 @@
 ---
-title: 측정부터 시작한 메인페이지 성능 개선 3편: 실측과 Lighthouse가 다르게 말할 때
+title: 실측과 Lighthouse가 다르게 말할 때 (메인페이지 성능 개선 3편)
 description: DevTools 실측에서는 하이드레이션이 0.9초 빨라졌지만 Lighthouse 점수는 98점에서 91점으로 떨어진 웹폰트 최적화를 되돌린 과정과, 그 과정에서 찾은 Lighthouse 이미지 중복 요청의 원인을 정리했습니다.
 date: 2026-11-02
 author: 김주희
