@@ -70,7 +70,7 @@ Profiler로 들여다보니 이야기가 달랐습니다. 조건을 바꿀 때�
 
 > 카드 20개 × 2번 = 조건 1번에 최대 40번 → 조건 5번에 최대 200번
 
-실제로는 195번이 기록됐습니다. 새 목록에서 처음 나타난 카드는 다시 그리기가 아니라 처음 그리기로 기록되어, 최대치보다 조금 적게 나옵니다.
+실제로는 195번이 기록됐습니다.
 
 ![개선 전 ProductCard 하나를 선택한 React Profiler. Why did this render?에 The parent component rendered가 표시되고, Rendered at에 2.9s와 3.7s 두 번이 기록됨](/images/2026-11-11-product-list-performance-2-card-rerender/before-card-why-rendered.png "개선 전: 카드가 다시 그려진 이유와 횟수")
 
