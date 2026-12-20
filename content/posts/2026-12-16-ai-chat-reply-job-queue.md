@@ -8,7 +8,7 @@ tags: [Redis Streams, Message Queue, 장애 테스트, Reliability]
 featured: false
 ---
 
-![Tiger](/images/2026-12-16-ai-chat-reply-job-queue/tiger.jpeg "호랑이는 가죽을, 사람은 이름을. 서버는 작업을 남깁니다.")
+![Tiger](/images/2026-12-16-ai-chat-reply-job-queue/tiger.png "호랑이는 가죽을, 사람은 이름을. 서버는 작업을 남깁니다.")
 
 안녕하세요! NeedU 백엔드 개발자 노주연입니다.<br>AI 챗봇 실시간 답변 시리즈의 마지막 이야기, Redis Streams를 활용한 작업 유실 문제 해결 시작합니다.
 
