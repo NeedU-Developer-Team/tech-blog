@@ -335,6 +335,9 @@ svg { display: block; }
 .prose th, .prose td { padding: 12px 16px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
 .prose th { background: var(--bg-soft); color: var(--text); font-weight: 600; }
 .prose tr:last-child td { border-bottom: 0; }
+.prose .is-emphasized { border-right: 2px solid var(--brand); border-left: 2px solid var(--brand); background: var(--brand-soft); }
+.prose th.is-emphasized { border-top: 2px solid var(--brand); }
+.prose tr:last-child td.is-emphasized { border-bottom: 2px solid var(--brand); }
 .article-tags { margin-top: 70px; display: flex; flex-wrap: wrap; gap: 8px; }
 .article-tags span { padding: 7px 12px; border-radius: 999px; background: var(--bg-soft); color: var(--text-secondary); font-size: .78rem; }
 .article-share { margin-top: 34px; padding: 28px; display: flex; align-items: center; justify-content: space-between; border-radius: 18px; background: var(--surface) var(--box-gradient); box-shadow: var(--box-shadow); }

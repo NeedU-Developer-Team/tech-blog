@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" width="1200" height="670" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect x="0.5" y="0.5" width="1199" height="669" rx="16" fill="#ffffff" stroke="#e2e5ea"/>
+<text x="40" y="50" font-size="28" font-weight="700" fill="#191f28">개선 전 메인페이지 요청 타임라인</text>
+<text x="40" y="82" font-size="18" fill="#6b7684">HAR 1회 · 느린 4G · CPU 4배 감속 · 캐시 사용 중지 · 막대는 요청 시작부터 응답 완료까지</text>
+<g transform="translate(0,44)"><line x1="250.0" y1="112" x2="250.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="250.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">0s</text>
+<line x1="341.0" y1="112" x2="341.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="341.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">1s</text>
+<line x1="432.0" y1="112" x2="432.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="432.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">2s</text>
+<line x1="523.0" y1="112" x2="523.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="523.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">3s</text>
+<line x1="614.0" y1="112" x2="614.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="614.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">4s</text>
+<line x1="705.0" y1="112" x2="705.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="705.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">5s</text>
+<line x1="796.0" y1="112" x2="796.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="796.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">6s</text>
+<line x1="887.0" y1="112" x2="887.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="887.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">7s</text>
+<line x1="978.0" y1="112" x2="978.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="978.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">8s</text>
+<line x1="1069.0" y1="112" x2="1069.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="1069.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">9s</text>
+<line x1="1160.0" y1="112" x2="1160.0" y2="516" stroke="#f2f4f6" stroke-width="1"/>
+<text x="1160.0" y="542" text-anchor="middle" font-size="16" fill="#8b95a1">10s</text>
+<text x="234" y="142" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">HTML 문서</text>
+<rect x="250.0" y="126" width="53.781000000000006" height="24" rx="4" fill="#8b95a1"/>
+<text x="313.781" y="144" text-anchor="start" font-size="15" font-weight="600" fill="#4e5968">4.2kB · 0.59s 완료</text>
+<text x="234" y="186" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">렌더링 차단 CSS</text>
+<rect x="306.966" y="170" width="112.20299999999997" height="24" rx="4" fill="#8b95a1"/>
+<text x="429.169" y="188" text-anchor="start" font-size="15" font-weight="600" fill="#4e5968">9.3kB · 1.86s 완료</text>
+<text x="234" y="230" text-anchor="end" font-size="18" font-weight="700" fill="#191f28">웹폰트 Regular</text>
+<rect x="306.966" y="214" width="824.187" height="24" rx="4" fill="#f04452"/>
+<text x="1121.153" y="232" text-anchor="end" font-size="15" font-weight="600" fill="#ffffff">494kB · 9.68s 완료</text>
+<text x="316.966" y="232" font-size="14" font-weight="700" fill="#ffffff">원인 1</text>
+<text x="234" y="274" text-anchor="end" font-size="18" font-weight="700" fill="#191f28">웹폰트 Bold</text>
+<rect x="306.966" y="258" width="815.0869999999999" height="24" rx="4" fill="#f04452"/>
+<text x="1112.0529999999999" y="276" text-anchor="end" font-size="15" font-weight="600" fill="#ffffff">478kB · 9.58s 완료</text>
+<text x="316.966" y="276" font-size="14" font-weight="700" fill="#ffffff">원인 1</text>
+<text x="234" y="318" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">분석 스크립트</text>
+<rect x="307.148" y="302" width="467.649" height="24" rx="4" fill="#ff9500"/>
+<text x="784.797" y="320" text-anchor="start" font-size="15" font-weight="600" fill="#4e5968">177kB · 5.77s 완료</text>
+<text x="315.148" y="320" text-anchor="start" font-size="14" font-weight="700" fill="#ffffff">원인 2</text>
+<text x="234" y="362" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">초기 JS 13개</text>
+<rect x="306.966" y="346" width="369.82399999999996" height="24" rx="4" fill="#3182f6"/>
+<text x="686.79" y="364" text-anchor="start" font-size="15" font-weight="600" fill="#4e5968">232kB · 4.69s 완료</text>
+<text x="234" y="406" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">안내 문구 API</text>
+<rect x="691.5319999999999" y="390" width="54.41800000000012" height="24" rx="4" fill="#ff9500"/>
+<text x="755.95" y="408" text-anchor="start" font-size="15" font-weight="600" fill="#4e5968">5.45s 완료</text>
+<text x="683.5319999999999" y="408" text-anchor="end" font-size="14" font-weight="700" fill="#ff9500">원인 3</text>
+<text x="234" y="450" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">추천 상품 API</text>
+<rect x="746.678" y="434" width="57.60299999999995" height="24" rx="4" fill="#ff9500"/>
+<text x="814.281" y="452" text-anchor="start" font-size="15" font-weight="600" fill="#4e5968">6.09s 완료</text>
+<text x="738.678" y="452" text-anchor="end" font-size="14" font-weight="700" fill="#ff9500">원인 4</text>
+<text x="234" y="494" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">상품 사진 3장</text>
+<rect x="805.464" y="478" width="101.1919999999999" height="24" rx="4" fill="#ff9500"/>
+<text x="916.656" y="496" text-anchor="start" font-size="15" font-weight="600" fill="#4e5968">39kB · 7.22s 완료</text>
+<text x="813.464" y="496" text-anchor="start" font-size="14" font-weight="700" fill="#ffffff">원인 5</text>
+<line x1="420.534" y1="98" x2="420.534" y2="516" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="420.534" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#191f28">① 1.87s</text>
+<line x1="745.95" y1="98" x2="745.95" y2="516" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="745.95" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#191f28">② 5.45s</text>
+<line x1="906.656" y1="98" x2="906.656" y2="516" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="906.656" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#191f28">③ 7.22s</text>
+<rect x="40" y="564" width="18" height="18" rx="3" fill="#f04452"/><text x="66" y="578" font-size="16" fill="#4e5968">이 글에서 다룬 원인 (웹폰트)</text>
+<rect x="320" y="564" width="18" height="18" rx="3" fill="#ff9500"/><text x="346" y="578" font-size="16" fill="#4e5968">그 밖의 원인</text>
+<rect x="530" y="564" width="18" height="18" rx="3" fill="#3182f6"/><text x="556" y="578" font-size="16" fill="#4e5968">페이지를 동작시키는 JS</text>
+<text x="790" y="578" font-size="16" fill="#4e5968">점선: ①②③ 시점</text>
+</g></svg>

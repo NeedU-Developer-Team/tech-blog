@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 602" width="1200" height="602" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect x="0.5" y="0.5" width="1199" height="601" rx="16" fill="#ffffff" stroke="#e2e5ea"/>
+<text x="40" y="50" font-size="28" font-weight="700" fill="#191f28">단계별 ①②③ 시점 변화</text>
+<text x="40" y="82" font-size="18" fill="#6b7684">HAR 각 1회 · 느린 4G · CPU 4배 감속 · 캐시 사용 중지 · 숫자는 초 단위</text>
+<line x1="300.0" y1="130" x2="300.0" y2="512" stroke="#f2f4f6"/>
+<text x="300.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">0s</text>
+<line x1="405.0" y1="130" x2="405.0" y2="512" stroke="#f2f4f6"/>
+<text x="405.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">1s</text>
+<line x1="510.0" y1="130" x2="510.0" y2="512" stroke="#f2f4f6"/>
+<text x="510.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">2s</text>
+<line x1="615.0" y1="130" x2="615.0" y2="512" stroke="#f2f4f6"/>
+<text x="615.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">3s</text>
+<line x1="720.0" y1="130" x2="720.0" y2="512" stroke="#f2f4f6"/>
+<text x="720.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">4s</text>
+<line x1="825.0" y1="130" x2="825.0" y2="512" stroke="#f2f4f6"/>
+<text x="825.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">5s</text>
+<line x1="930.0" y1="130" x2="930.0" y2="512" stroke="#f2f4f6"/>
+<text x="930.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">6s</text>
+<line x1="1035.0" y1="130" x2="1035.0" y2="512" stroke="#f2f4f6"/>
+<text x="1035.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">7s</text>
+<line x1="1140.0" y1="130" x2="1140.0" y2="512" stroke="#f2f4f6"/>
+<text x="1140.0" y="536" text-anchor="middle" font-size="15" fill="#8b95a1">8s</text>
+<text x="280" y="156" text-anchor="end" font-size="18" font-weight="700" fill="#191f28">개선 전</text>
+<line x1="300.0" y1="150" x2="1057.6799999999998" y2="150" stroke="#4e5968" stroke-width="3" stroke-linecap="round"/>
+<circle cx="496.77" cy="150" r="8" fill="#8b95a1" stroke="#fff" stroke-width="2"/>
+<text x="496.77" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">1.87</text>
+<circle cx="872.25" cy="150" r="8" fill="#ff9500" stroke="#fff" stroke-width="2"/>
+<text x="872.25" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">5.45</text>
+<circle cx="1057.6799999999998" cy="150" r="8" fill="#f04452" stroke="#fff" stroke-width="2"/>
+<text x="1057.6799999999998" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">7.22</text>
+<text x="280" y="218" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">1. preload 끄기 (되돌림)</text>
+<line x1="300.0" y1="212" x2="1102.725" y2="212" stroke="#8b95a1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="440.385" cy="212" r="8" fill="#8b95a1" stroke="#fff" stroke-width="2"/>
+<text x="440.385" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">1.34</text>
+<circle cx="916.035" cy="212" r="8" fill="#ff9500" stroke="#fff" stroke-width="2"/>
+<text x="916.035" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">5.87</text>
+<circle cx="1102.725" cy="212" r="8" fill="#f04452" stroke="#fff" stroke-width="2"/>
+<text x="1102.725" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">7.64</text>
+<text x="280" y="280" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">2. woff2 전환</text>
+<line x1="300.0" y1="274" x2="1065.24" y2="274" stroke="#8b95a1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="498.555" cy="274" r="8" fill="#8b95a1" stroke="#fff" stroke-width="2"/>
+<text x="498.555" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">1.89</text>
+<circle cx="877.185" cy="274" r="8" fill="#ff9500" stroke="#fff" stroke-width="2"/>
+<text x="877.185" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">5.50</text>
+<circle cx="1065.24" cy="274" r="8" fill="#f04452" stroke="#fff" stroke-width="2"/>
+<text x="1065.24" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">7.29</text>
+<text x="280" y="342" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">3. 글자 범위 분할</text>
+<line x1="300.0" y1="336" x2="754.335" y2="336" stroke="#8b95a1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="549.06" cy="336" r="8" fill="#8b95a1" stroke="#fff" stroke-width="2"/>
+<text x="549.06" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">2.37</text>
+<circle cx="754.335" cy="336" r="8" fill="#ff9500" stroke="#fff" stroke-width="2"/>
+<text x="754.335" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">4.33</text>
+<text x="788.335" y="341" font-size="14" fill="#8b95a1">③ 기록 없음</text>
+<text x="280" y="404" text-anchor="end" font-size="18" font-weight="500" fill="#191f28">4. 폰트 CSS 분리</text>
+<line x1="300.0" y1="398" x2="982.08" y2="398" stroke="#8b95a1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="441.12" cy="398" r="8" fill="#8b95a1" stroke="#fff" stroke-width="2"/>
+<text x="441.12" y="382" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">1.34</text>
+<circle cx="802.74" cy="398" r="8" fill="#ff9500" stroke="#fff" stroke-width="2"/>
+<text x="802.74" y="382" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">4.79</text>
+<circle cx="982.08" cy="398" r="8" fill="#f04452" stroke="#fff" stroke-width="2"/>
+<text x="982.08" y="382" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">6.50</text>
+<rect x="24" y="434" width="1152" height="56" rx="10" fill="#f2f8ff"/>
+<text x="280" y="466" text-anchor="end" font-size="18" font-weight="700" fill="#1b64da">5. 로더 위치 이동</text>
+<line x1="300.0" y1="460" x2="946.695" y2="460" stroke="#3182f6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="486.48" cy="460" r="8" fill="#8b95a1" stroke="#fff" stroke-width="2"/>
+<text x="486.48" y="444" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">1.78</text>
+<circle cx="762.9449999999999" cy="460" r="8" fill="#ff9500" stroke="#fff" stroke-width="2"/>
+<text x="762.9449999999999" y="444" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">4.41</text>
+<circle cx="946.695" cy="460" r="8" fill="#f04452" stroke="#fff" stroke-width="2"/>
+<text x="946.695" y="444" text-anchor="middle" font-size="13" font-weight="600" fill="#4e5968">6.16</text>
+<circle cx="48" cy="567" r="8" fill="#8b95a1"/><text x="64" y="572" font-size="16" fill="#4e5968">① 헤더 표시 (DCL)</text>
+<circle cx="308" cy="567" r="8" fill="#ff9500"/><text x="324" y="572" font-size="16" fill="#4e5968">② 안내 문구 API 응답</text>
+<circle cx="568" cy="567" r="8" fill="#f04452"/><text x="584" y="572" font-size="16" fill="#4e5968">③ 상품 사진 응답 완료</text>
+</svg>

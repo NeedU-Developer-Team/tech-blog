@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 776" width="1200" height="776" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect x="0.5" y="0.5" width="1199" height="775" rx="16" fill="#ffffff" stroke="#e2e5ea"/>
+<line x1="1160.0" y1="120" x2="1160.0" y2="716" stroke="#f2f4f6"/>
+<line x1="1065.0" y1="120" x2="1065.0" y2="716" stroke="#f2f4f6"/>
+<line x1="970.0" y1="120" x2="970.0" y2="716" stroke="#f2f4f6"/>
+<line x1="875.0" y1="120" x2="875.0" y2="716" stroke="#f2f4f6"/>
+<line x1="780.0" y1="120" x2="780.0" y2="716" stroke="#f2f4f6"/>
+<line x1="685.0" y1="120" x2="685.0" y2="716" stroke="#f2f4f6"/>
+<line x1="590.0" y1="120" x2="590.0" y2="716" stroke="#f2f4f6"/>
+<line x1="495.0" y1="120" x2="495.0" y2="716" stroke="#f2f4f6"/>
+<line x1="400.0" y1="120" x2="400.0" y2="716" stroke="#f2f4f6"/>
+<line x1="305.0" y1="120" x2="305.0" y2="716" stroke="#f2f4f6"/>
+<line x1="210.0" y1="120" x2="210.0" y2="716" stroke="#f2f4f6"/>
+<text x="40" y="50" font-size="28" font-weight="700" fill="#191f28">preload를 끄기 전과 후의 요청 흐름</text>
+<text x="40" y="82" font-size="18" fill="#6b7684">HAR 각 1회 · 회색 선은 대기열에서 기다린 시간, 파란 막대는 실제 다운로드</text>
+<text x="40" y="130" font-size="22" font-weight="700" fill="#4e5968">개선 전 · preload 사용</text>
+<text x="40" y="158" font-size="16" fill="#6b7684">폰트를 HTML에서 미리 발견해 High로 요청. JS는 기다리지 않고 바로 시작</text>
+<text x="196" y="198" text-anchor="end" font-size="16" fill="#191f28">폰트 Bold</text>
+<rect x="269.47" y="184" width="850.9606949990848" height="18" rx="3" fill="#f04452"/>
+<text x="277.47" y="198" font-size="13" font-weight="700" fill="#fff">High</text>
+<text x="196" y="224" text-anchor="end" font-size="16" fill="#191f28">폰트 Regular</text>
+<rect x="269.47" y="210" width="860.4528100031894" height="18" rx="3" fill="#f04452"/>
+<text x="277.47" y="224" font-size="13" font-weight="700" fill="#fff">High</text>
+<text x="196" y="306.5" text-anchor="end" font-size="16" fill="#191f28">초기 JS 13개</text>
+<rect x="270.2365550011923" y="234" width="72.73247499948224" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.26125500071134" y="245" width="117.89015499782244" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.26553000225505" y="256" width="147.11053999995295" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.2689500035415" y="267" width="385.38203499903216" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.28671499857484" y="278" width="223.95338000126378" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.3074249984145" y="289" width="89.26855500195569" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.3367799980305" y="300" width="111.56097000406635" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.36661000375807" y="311" width="120.86089999932159" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.3773449985341" y="322" width="127.95559500040878" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.38342499666976" y="333" width="134.27375999979546" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.39207000223314" y="344" width="81.32322999681486" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.40109500072305" y="355" width="93.12488999521486" height="10" rx="2" fill="#3182f6"/>
+<rect x="270.404324995033" y="366" width="67.76397500201546" height="10" rx="2" fill="#3182f6"/>
+<line x1="670.94" y1="210" x2="670.94" y2="387" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="678.94" y="383" font-size="15" font-weight="700" fill="#191f28">안내 문구 API 시작 4.85s</text>
+<text x="40" y="433" font-size="22" font-weight="700" fill="#f04452">preload 끔</text>
+<text x="40" y="461" font-size="16" fill="#6b7684">폰트를 CSS에서 발견해 VeryHigh로 요청. JS는 최대 4초 동안 대기열에 묶임</text>
+<text x="196" y="501" text-anchor="end" font-size="16" fill="#191f28">폰트 Bold</text>
+<rect x="335.78" y="487" width="490.0212100020144" height="18" rx="3" fill="#f04452"/>
+<text x="343.78" y="501" font-size="13" font-weight="700" fill="#fff">VeryHigh</text>
+<text x="196" y="527" text-anchor="end" font-size="16" fill="#191f28">폰트 Regular</text>
+<rect x="768.22" y="513" width="352.0870999980252" height="18" rx="3" fill="#f04452"/>
+<text x="776.22" y="527" font-size="13" font-weight="700" fill="#fff">VeryHigh</text>
+<text x="196" y="609.5" text-anchor="end" font-size="16" fill="#191f28">초기 JS 13개</text>
+<rect x="269.28" y="539" width="55.476769998746136" height="6" fill="#d1d6db"/>
+<rect x="324.7567699987461" y="537" width="56.157730000599145" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="550" width="64.95995500019575" height="6" fill="#d1d6db"/>
+<rect x="334.2399550001957" y="548" width="77.54764500237712" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="561" width="65.87945999927558" height="6" fill="#d1d6db"/>
+<rect x="335.15945999927555" y="559" width="157.44606499850545" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="572" width="65.8905749999692" height="6" fill="#d1d6db"/>
+<rect x="335.1705749999692" y="570" width="99.6637400002212" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="583" width="65.89171499985741" height="6" fill="#d1d6db"/>
+<rect x="335.1717149998574" y="581" width="259.4870850003231" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="594" width="223.36723000239738" height="6" fill="#d1d6db"/>
+<rect x="492.64723000239735" y="592" width="61.6076900001716" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="605" width="280.2807799990477" height="6" fill="#d1d6db"/>
+<rect x="549.5607799990477" y="603" width="70.4498149994107" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="616" width="280.28325000192626" height="6" fill="#d1d6db"/>
+<rect x="549.5632500019262" y="614" width="72.85587999972859" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="627" width="280.3031050021202" height="6" fill="#d1d6db"/>
+<rect x="549.5831050021202" y="625" width="76.70955499893512" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="638" width="285.0119700017674" height="6" fill="#d1d6db"/>
+<rect x="554.2919700017674" y="636" width="76.74650999953178" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="649" width="325.38269500057936" height="6" fill="#d1d6db"/>
+<rect x="594.6626950005793" y="647" width="56.167704998962336" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="660" width="361.7817550033576" height="6" fill="#d1d6db"/>
+<rect x="631.0617550033576" y="658" width="57.802749998191075" height="10" rx="2" fill="#3182f6"/>
+<rect x="269.28" y="671" width="381.5766200032556" height="6" fill="#d1d6db"/>
+<rect x="650.8566200032556" y="669" width="54.64608999820143" height="10" rx="2" fill="#3182f6"/>
+<line x1="711.885" y1="513" x2="711.885" y2="690" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="719.885" y="686" font-size="15" font-weight="700" fill="#191f28">안내 문구 API 시작 5.28s</text>
+<text x="210.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">0s</text>
+<text x="305.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">1s</text>
+<text x="400.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">2s</text>
+<text x="495.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">3s</text>
+<text x="590.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">4s</text>
+<text x="685.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">5s</text>
+<text x="780.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">6s</text>
+<text x="875.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">7s</text>
+<text x="970.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">8s</text>
+<text x="1065.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">9s</text>
+<text x="1160.0" y="740" text-anchor="middle" font-size="15" fill="#8b95a1">10s</text>
+</svg>
