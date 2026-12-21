@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 658" width="1200" height="658" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect x="0.5" y="0.5" width="1199" height="657" rx="16" fill="#ffffff" stroke="#e2e5ea"/>
+<text x="40" y="50" font-size="28" font-weight="700" fill="#191f28">woff2 전환과 글자 범위 분할 전후의 요청 흐름</text>
+<text x="40" y="82" font-size="18" fill="#6b7684">HAR 각 1회 · ① 헤더 표시(DCL) · ② 안내 문구 API 응답 완료</text>
+<line x1="210.0" y1="110" x2="210.0" y2="608" stroke="#f2f4f6"/>
+<text x="210.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">0s</text>
+<line x1="305.0" y1="110" x2="305.0" y2="608" stroke="#f2f4f6"/>
+<text x="305.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">1s</text>
+<line x1="400.0" y1="110" x2="400.0" y2="608" stroke="#f2f4f6"/>
+<text x="400.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">2s</text>
+<line x1="495.0" y1="110" x2="495.0" y2="608" stroke="#f2f4f6"/>
+<text x="495.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">3s</text>
+<line x1="590.0" y1="110" x2="590.0" y2="608" stroke="#f2f4f6"/>
+<text x="590.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">4s</text>
+<line x1="685.0" y1="110" x2="685.0" y2="608" stroke="#f2f4f6"/>
+<text x="685.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">5s</text>
+<line x1="780.0" y1="110" x2="780.0" y2="608" stroke="#f2f4f6"/>
+<text x="780.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">6s</text>
+<line x1="875.0" y1="110" x2="875.0" y2="608" stroke="#f2f4f6"/>
+<text x="875.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">7s</text>
+<line x1="970.0" y1="110" x2="970.0" y2="608" stroke="#f2f4f6"/>
+<text x="970.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">8s</text>
+<line x1="1065.0" y1="110" x2="1065.0" y2="608" stroke="#f2f4f6"/>
+<text x="1065.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">9s</text>
+<line x1="1160.0" y1="110" x2="1160.0" y2="608" stroke="#f2f4f6"/>
+<text x="1160.0" y="630" text-anchor="middle" font-size="15" fill="#8b95a1">10s</text>
+<text x="40" y="130" font-size="22" font-weight="700" fill="#4e5968">개선 전</text>
+<text x="134" y="130" font-size="16" fill="#6b7684">TTF 2개 · 972kB · High</text>
+<text x="196" y="165" text-anchor="end" font-size="16" fill="#191f28">렌더링 차단 CSS</text>
+<rect x="269.47" y="151" width="117.13499999999999" height="20" rx="3" fill="#8b95a1"/>
+<text x="394.605" y="166" font-size="14" font-weight="600" fill="#4e5968">8.3kB · 1.86s</text>
+<text x="196" y="195" text-anchor="end" font-size="16" fill="#191f28">웹폰트</text>
+<rect x="269.47" y="181" width="860.415" height="20" rx="3" fill="#f04452"/>
+<text x="1137.885" y="196" font-size="14" font-weight="600" fill="#4e5968">9.68s</text>
+<text x="196" y="225" text-anchor="end" font-size="16" fill="#191f28">초기 JS</text>
+<rect x="269.565" y="211" width="386.08" height="20" rx="3" fill="#3182f6"/>
+<text x="663.645" y="226" font-size="14" font-weight="600" fill="#4e5968">4.69s</text>
+<line x1="388.03" y1="146" x2="388.03" y2="238" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="388.03" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">① 1.87s</text>
+<line x1="727.75" y1="146" x2="727.75" y2="238" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="727.75" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">② 5.45s</text>
+<text x="40" y="296" font-size="22" font-weight="700" fill="#4e5968">woff2 전환</text>
+<text x="269" y="296" font-size="16" fill="#6b7684">woff2 2개 · 572kB · High</text>
+<text x="196" y="331" text-anchor="end" font-size="16" fill="#191f28">렌더링 차단 CSS</text>
+<rect x="271.655" y="317" width="115.42500000000007" height="20" rx="3" fill="#8b95a1"/>
+<text x="395.08000000000004" y="332" font-size="14" font-weight="600" fill="#4e5968">8.1kB · 1.86s</text>
+<text x="196" y="361" text-anchor="end" font-size="16" fill="#191f28">웹폰트</text>
+<rect x="271.56" y="347" width="638.78" height="20" rx="3" fill="#f04452"/>
+<text x="918.34" y="362" font-size="14" font-weight="600" fill="#4e5968">7.37s</text>
+<text x="196" y="391" text-anchor="end" font-size="16" fill="#191f28">초기 JS</text>
+<rect x="271.655" y="377" width="386.17499999999995" height="20" rx="3" fill="#3182f6"/>
+<text x="665.8299999999999" y="392" font-size="14" font-weight="600" fill="#4e5968">4.71s</text>
+<line x1="389.645" y1="312" x2="389.645" y2="404" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="389.645" y="422" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">① 1.89s</text>
+<line x1="732.215" y1="312" x2="732.215" y2="404" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="732.215" y="422" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">② 5.50s</text>
+<text x="40" y="462" font-size="22" font-weight="700" fill="#3182f6">글자 범위 분할</text>
+<text x="339" y="462" font-size="16" fill="#6b7684">woff2 파일 12개 · 약 98kB (안내 문구까지) · VeryHigh</text>
+<text x="196" y="497" text-anchor="end" font-size="16" fill="#191f28">렌더링 차단 CSS</text>
+<rect x="267.095" y="483" width="165.58499999999998" height="20" rx="3" fill="#8b95a1"/>
+<text x="440.68" y="498" font-size="14" font-weight="600" fill="#4e5968">30.0kB · 2.34s</text>
+<text x="196" y="527" text-anchor="end" font-size="16" fill="#191f28">웹폰트</text>
+<rect x="433.725" y="513" width="290.225" height="20" rx="3" fill="#f04452"/>
+<text x="731.95" y="528" font-size="14" font-weight="600" fill="#4e5968">5.41s</text>
+<text x="196" y="557" text-anchor="end" font-size="16" fill="#191f28">초기 JS</text>
+<rect x="267.095" y="543" width="284.42999999999995" height="20" rx="3" fill="#3182f6"/>
+<text x="559.525" y="558" font-size="14" font-weight="600" fill="#4e5968">3.60s</text>
+<line x1="435.34000000000003" y1="478" x2="435.34000000000003" y2="570" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="435.34000000000003" y="588" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">① 2.37s</text>
+<line x1="621.065" y1="478" x2="621.065" y2="570" stroke="#191f28" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="621.065" y="588" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">② 4.33s</text>
+</svg>
