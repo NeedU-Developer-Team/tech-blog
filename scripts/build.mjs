@@ -119,8 +119,12 @@ function markdownToHtml(markdown) {
   };
   const flushTable = () => {
     if (!table) return;
-    const [head, ...rows] = table;
-    html.push(`<div class="table-wrap"><table><thead><tr>${head.map((cell) => `<th>${inlineMarkdown(cell)}</th>`).join('')}</tr></thead><tbody>${rows.map((row) => `<tr>${row.map((cell) => `<td>${inlineMarkdown(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+    const [rawHead, ...rows] = table;
+    // 제목 칸 끝에 {강조}를 적은 열은 배경색과 테두리로 강조한다
+    const emphasized = rawHead.map((cell) => /\s*\{강조\}$/.test(cell));
+    const head = rawHead.map((cell) => cell.replace(/\s*\{강조\}$/, ''));
+    const cellClass = (index) => (emphasized[index] ? ' class="is-emphasized"' : '');
+    html.push(`<div class="table-wrap"><table><thead><tr>${head.map((cell, index) => `<th${cellClass(index)}>${inlineMarkdown(cell)}</th>`).join('')}</tr></thead><tbody>${rows.map((row) => `<tr>${row.map((cell, index) => `<td${cellClass(index)}>${inlineMarkdown(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
     table = null;
   };
 
