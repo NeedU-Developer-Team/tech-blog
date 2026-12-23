@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif">
+<rect width="760" height="380" fill="#ffffff"/>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7684"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#191f28">10초 동안 응답이 없으면 실패로 바꾸기 전에 서버에 물어봅니다</text>
+<g text-anchor="middle" font-size="14">
+<rect x="40" y="150" width="140" height="56" rx="10" fill="#e8f3ff" stroke="#3182f6"/><text x="110" y="175" font-weight="700" fill="#1b64da">전송 중</text><text x="110" y="194" font-size="12" fill="#6b7684">응답 10초 대기</text>
+<rect x="250" y="150" width="190" height="56" rx="10" fill="#f2f4f6"/><text x="345" y="175" font-weight="700" fill="#191f28">최근 메시지 조회</text><text x="345" y="194" font-size="12" fill="#6b7684">내 메시지 중 같은 id가 있나?</text>
+<rect x="530" y="70" width="190" height="56" rx="10" fill="#e7f9f0" stroke="#12b886"/><text x="625" y="95" font-weight="700" fill="#0ca678">있음 → 저장 확정</text><text x="625" y="114" font-size="12" fill="#6b7684">다시 보내지 않음</text>
+<rect x="530" y="230" width="190" height="56" rx="10" fill="#fff4f4" stroke="#f04452"/><text x="625" y="255" font-weight="700" fill="#e42939">없음·조회 실패 → 실패</text><text x="625" y="274" font-size="12" fill="#6b7684">재전송 버튼 표시</text>
+</g>
+<g fill="none" stroke="#6b7684" stroke-width="2"><path d="M180 178 L246 178" marker-end="url(#k)"/><path d="M440 168 L526 104" marker-end="url(#k)"/><path d="M440 188 L526 252" marker-end="url(#k)"/></g>
+<rect x="40" y="310" width="680" height="50" rx="10" fill="#f9fafb"/>
+<text x="380" y="340" text-anchor="middle" font-size="13" fill="#4e5968">조회하는 동안 응답이 오거나 다시 보냈다면, 늦게 끝난 조회 결과로 상태를 덮어쓰지 않습니다.</text>
+</svg>

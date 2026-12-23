@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#191f28">연결이 끊긴 시점에 따라 메시지 결과가 달라집니다</text>
+<g font-size="14" fill="#4e5968">
+<text x="20" y="88" font-weight="700" font-size="13" fill="#191f28">클라이언트</text>
+<text x="20" y="168" font-weight="700" font-size="13" fill="#191f28">서버</text>
+</g>
+<line x1="90" y1="84" x2="720" y2="84" stroke="#d1d6db" stroke-width="2"/>
+<line x1="90" y1="164" x2="720" y2="164" stroke="#d1d6db" stroke-width="2"/>
+<!-- case A -->
+<g>
+<rect x="100" y="60" width="180" height="128" rx="10" fill="#f2f4f6"/>
+<text x="190" y="110" text-anchor="middle" font-size="22" fill="#f04452">✕</text>
+<text x="190" y="140" text-anchor="middle" font-size="13" fill="#4e5968">보내는 순간 이미 끊김</text>
+</g>
+<g>
+<rect x="300" y="60" width="200" height="128" rx="10" fill="#f2f4f6"/>
+<line x1="330" y1="92" x2="400" y2="156" stroke="#3182f6" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="460" y="118" text-anchor="middle" font-size="22" fill="#f04452">✕</text>
+<line x1="410" y1="156" x2="440" y2="128" stroke="#b0b8c1" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="400" y="182" text-anchor="middle" font-size="13" fill="#4e5968">저장 직후 응답 전에 끊김</text>
+</g>
+<g>
+<rect x="520" y="60" width="200" height="128" rx="10" fill="#f2f4f6"/>
+<line x1="550" y1="92" x2="620" y2="156" stroke="#3182f6" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="630" y1="156" x2="665" y2="120" stroke="#b0b8c1" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="680" y="112" font-size="16" fill="#f04452">?</text>
+<text x="620" y="182" text-anchor="middle" font-size="13" fill="#4e5968">연결은 그대로, 응답만 사라짐</text>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3182f6"/></marker></defs>
+<g font-size="13">
+<text x="190" y="232" text-anchor="middle" font-weight="700" fill="#191f28">① 서버에 도착 못 함</text>
+<text x="400" y="232" text-anchor="middle" font-weight="700" fill="#191f28">② 저장됐지만 클라이언트는 모름</text>
+<text x="620" y="232" text-anchor="middle" font-weight="700" fill="#191f28">③ 저장됐지만 클라이언트는 모름</text>
+<text x="190" y="262" text-anchor="middle" fill="#4e5968">저장 안 됨</text>
+<text x="400" y="262" text-anchor="middle" fill="#4e5968">상대는 받았을 수도 있음</text>
+<text x="620" y="262" text-anchor="middle" fill="#4e5968">상대는 받았을 수도 있음</text>
+</g>
+<rect x="100" y="292" width="620" height="78" rx="10" fill="#fff4f4"/>
+<text x="410" y="324" text-anchor="middle" font-size="14" fill="#191f28">기존에는 세 경우 모두 <tspan font-weight="700" fill="#f04452">"전송 실패"</tspan>로 표시했습니다.</text>
+<text x="410" y="350" text-anchor="middle" font-size="13" fill="#4e5968">②, ③은 상대 화면에는 메시지가 있는데 내 화면에서만 실패로 보일 수 있습니다.</text>
+</svg>

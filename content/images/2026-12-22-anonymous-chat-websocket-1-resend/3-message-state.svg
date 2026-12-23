@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7684"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#191f28">보내지 못한 메시지의 상태 변화</text>
+<g text-anchor="middle" font-size="14">
+<rect x="40" y="160" width="120" height="56" rx="10" fill="#f2f4f6"/><text x="100" y="185" font-weight="700" fill="#191f28">입력</text><text x="100" y="204" font-size="12" fill="#6b7684">id 생성</text>
+<rect x="250" y="70" width="150" height="56" rx="10" fill="#f2f4f6" stroke="#b0b8c1"/><text x="325" y="95" font-weight="700" fill="#191f28">QUEUED</text><text x="325" y="114" font-size="12" fill="#6b7684">"연결되면 전송"</text>
+<rect x="250" y="250" width="150" height="56" rx="10" fill="#e8f3ff" stroke="#3182f6"/><text x="325" y="275" font-weight="700" fill="#1b64da">SENDING</text><text x="325" y="294" font-size="12" fill="#6b7684">"전송 중"</text>
+<rect x="540" y="250" width="170" height="56" rx="10" fill="#e7f9f0" stroke="#12b886"/><text x="625" y="275" font-weight="700" fill="#0ca678">저장 확정</text><text x="625" y="294" font-size="12" fill="#6b7684">일반 메시지로 바뀜</text>
+<rect x="540" y="70" width="170" height="56" rx="10" fill="#fff4f4" stroke="#f04452"/><text x="625" y="95" font-weight="700" fill="#e42939">FAILED</text><text x="625" y="114" font-size="12" fill="#6b7684">재전송을 누르면 다시 전송 중</text>
+</g>
+<g fill="none" stroke="#6b7684" stroke-width="2" font-size="12">
+<path d="M160 175 L246 110" marker-end="url(#m)"/>
+<path d="M160 200 L246 268" marker-end="url(#m)"/>
+<path d="M310 126 L310 246" marker-end="url(#m)"/>
+<path d="M340 250 L340 130" marker-end="url(#m)"/>
+<path d="M400 278 L536 278" marker-end="url(#m)"/>
+<path d="M400 98 L536 98" marker-end="url(#m)"/>
+<path d="M400 262 L536 116" marker-end="url(#m)"/>
+</g>
+<g font-size="12" fill="#4e5968">
+<text x="150" y="132" text-anchor="end">끊긴 상태</text>
+<text x="150" y="250" text-anchor="end">연결된 상태</text>
+<text x="300" y="190" text-anchor="end">다시 연결 → 차례대로</text>
+<text x="350" y="190">응답 전 끊김</text>
+<text x="468" y="296" text-anchor="middle">확인 응답</text>
+<text x="468" y="90" text-anchor="middle">5분 초과 · 방 종료</text>
+<text x="425" y="150" text-anchor="middle">10초 응답 없음</text>
+<text x="425" y="166" text-anchor="middle">+ 서버에도 없음</text>
+</g>
+<text x="380" y="360" text-anchor="middle" font-size="13" fill="#4e5968">같은 메시지는 상태가 바뀌어도 처음 만든 clientMessageId를 계속 씁니다.</text>
+</svg>
