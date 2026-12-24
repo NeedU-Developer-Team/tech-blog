@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" font-family="Apple SD Gothic Neo, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d6455d"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+</defs>
+<rect width="960" height="640" fill="#ffffff"/>
+<text x="480.0" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#222">고친 뒤: 놓친 메시지 복구가 끝난 다음에 보냄</text>
+<rect x="100" y="62" width="240" height="40" rx="8" fill="#f2f4f7" stroke="#c9ced6"/>
+<text x="220" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#222">A 클라이언트</text>
+<rect x="620" y="62" width="240" height="40" rx="8" fill="#f2f4f7" stroke="#c9ced6"/>
+<text x="740" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#222">서버</text>
+<line x1="220" y1="102" x2="220" y2="620" stroke="#c9ced6" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="740" y1="102" x2="740" y2="620" stroke="#c9ced6" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="40" y="119" width="880" height="30" rx="6" fill="#eceef2"/><text x="480" y="139" text-anchor="middle" font-size="15" font-weight="700" fill="#444">연결 끊김</text>
+<rect x="70.0" y="172.0" width="300" height="36" rx="8" fill="#fff" stroke="#c9ced6"/><text x="220" y="199.0" text-anchor="middle" font-size="14.5" fill="#222">메시지 입력 → 「연결되면 전송」</text>
+<rect x="590.0" y="227.0" width="300" height="36" rx="8" fill="#fff" stroke="#c9ced6"/><text x="740" y="254.0" text-anchor="middle" font-size="14.5" fill="#222">B가 방을 나감 → 방 종료</text>
+<rect x="40" y="284" width="880" height="30" rx="6" fill="#eceef2"/><text x="480" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#444">다시 연결됨</text>
+<line x1="226" y1="350" x2="734" y2="350" stroke="#3b6fd8" stroke-width="2.5" marker-end="url(#ab)" stroke-dasharray="7 5"/><text x="480" y="341" text-anchor="middle" font-size="14.5" font-weight="700" fill="#3b6fd8">① 놓친 메시지 조회 GET ?afterMessageId=…</text>
+<rect x="50.0" y="387.0" width="340" height="36" rx="8" fill="#f7f8fa" stroke="#9aa3ae" stroke-dasharray="6 4"/><text x="220" y="414.0" text-anchor="middle" font-size="14.5" fill="#444">대기 메시지 전송은 복구가 끝날 때까지 보류</text>
+<line x1="734" y1="460" x2="226" y2="460" stroke="#3b6fd8" stroke-width="2.5" marker-end="url(#ab)" stroke-dasharray="7 5"/><text x="480" y="451" text-anchor="middle" font-size="14.5" font-weight="700" fill="#3b6fd8">조회 응답: roomStatus ENDED</text>
+<rect x="40.0" y="491.0" width="360" height="58" rx="8" fill="#eef3fd" stroke="#3b6fd8"/><text x="220" y="518.0" text-anchor="middle" font-size="14.5" fill="#1f4fb0">방 종료 반영 → 대기 메시지를</text><text x="220" y="540.0" text-anchor="middle" font-size="14.5" fill="#1f4fb0">「종료된 대화방이라 보내지 못했어요」로 정리</text>
+<rect x="50.0" y="577.0" width="340" height="36" rx="8" fill="#ecf8f1" stroke="#2e9d63"/><text x="220" y="604.0" text-anchor="middle" font-size="14.5" fill="#1d7a4a" font-weight="700">복구 끝 → 보낼 메시지가 없어 SEND 없음</text>
+</svg>

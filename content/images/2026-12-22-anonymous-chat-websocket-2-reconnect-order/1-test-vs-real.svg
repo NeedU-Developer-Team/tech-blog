@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<defs><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8b95a1"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#191f28">단위 테스트가 가정한 순서와 실제 순서</text>
+<g font-size="14" font-weight="700"><text x="40" y="92" fill="#4e5968">단위 테스트</text><text x="40" y="202" fill="#4e5968">실제 서버</text></g>
+<g text-anchor="middle" font-size="13">
+<rect x="150" y="66" width="170" height="44" rx="8" fill="#e7f9f0"/><text x="235" y="93" fill="#191f28">① 방 종료를 먼저 알림</text>
+<rect x="360" y="66" width="150" height="44" rx="8" fill="#f2f4f6"/><text x="435" y="93" fill="#191f28">② 다시 연결</text>
+<rect x="550" y="66" width="170" height="44" rx="8" fill="#f2f4f6"/><text x="635" y="93" fill="#191f28">③ 전송 안 함 ✓</text>
+<rect x="150" y="176" width="170" height="44" rx="8" fill="#f2f4f6"/><text x="235" y="203" fill="#191f28">① 다시 연결</text>
+<rect x="360" y="176" width="150" height="44" rx="8" fill="#fff4f4" stroke="#f04452"/><text x="435" y="203" fill="#e42939">② 대기 메시지 전송</text>
+<rect x="550" y="176" width="170" height="44" rx="8" fill="#e7f9f0"/><text x="635" y="203" fill="#191f28">③ 조회 응답으로 방 종료</text>
+</g>
+<g stroke="#8b95a1" stroke-width="2"><line x1="320" y1="88" x2="356" y2="88" marker-end="url(#t)"/><line x1="510" y1="88" x2="546" y2="88" marker-end="url(#t)"/><line x1="320" y1="198" x2="356" y2="198" marker-end="url(#t)"/><line x1="510" y1="198" x2="546" y2="198" marker-end="url(#t)"/></g>
+<rect x="40" y="254" width="680" height="52" rx="10" fill="#f9fafb"/>
+<text x="380" y="285" text-anchor="middle" font-size="13" fill="#4e5968">실제로는 방이 끝났다는 사실을 조회 응답이 와야 알 수 있어서, 전송이 먼저 나갔습니다.</text>
+</svg>

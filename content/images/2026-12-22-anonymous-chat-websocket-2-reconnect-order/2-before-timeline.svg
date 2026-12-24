@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="Apple SD Gothic Neo, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d6455d"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+</defs>
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="480.0" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#222">고치기 전: 다시 연결되자마자 두 일이 동시에 시작됨</text>
+<rect x="100" y="62" width="240" height="40" rx="8" fill="#f2f4f7" stroke="#c9ced6"/>
+<text x="220" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#222">A 클라이언트</text>
+<rect x="620" y="62" width="240" height="40" rx="8" fill="#f2f4f7" stroke="#c9ced6"/>
+<text x="740" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#222">서버</text>
+<line x1="220" y1="102" x2="220" y2="580" stroke="#c9ced6" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="740" y1="102" x2="740" y2="580" stroke="#c9ced6" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="40" y="119" width="880" height="30" rx="6" fill="#eceef2"/><text x="480" y="139" text-anchor="middle" font-size="15" font-weight="700" fill="#444">연결 끊김</text>
+<rect x="70.0" y="172.0" width="300" height="36" rx="8" fill="#fff" stroke="#c9ced6"/><text x="220" y="199.0" text-anchor="middle" font-size="14.5" fill="#222">메시지 입력 → 「연결되면 전송」</text>
+<rect x="590.0" y="227.0" width="300" height="36" rx="8" fill="#fff" stroke="#c9ced6"/><text x="740" y="254.0" text-anchor="middle" font-size="14.5" fill="#222">B가 방을 나감 → 방 종료</text>
+<rect x="40" y="284" width="880" height="30" rx="6" fill="#eceef2"/><text x="480" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#444">다시 연결됨</text>
+<line x1="226" y1="350" x2="734" y2="350" stroke="#d6455d" stroke-width="2.5" marker-end="url(#ar)"/><text x="480" y="341" text-anchor="middle" font-size="14.5" font-weight="700" fill="#d6455d">① 대기 메시지 바로 SEND</text>
+<line x1="226" y1="400" x2="734" y2="400" stroke="#3b6fd8" stroke-width="2.5" marker-end="url(#ab)" stroke-dasharray="7 5"/><text x="480" y="391" text-anchor="middle" font-size="14.5" font-weight="700" fill="#3b6fd8">② 놓친 메시지 조회 GET ?afterMessageId=…</text>
+<line x1="734" y1="450" x2="226" y2="450" stroke="#d6455d" stroke-width="2.5" marker-end="url(#ar)"/><text x="480" y="441" text-anchor="middle" font-size="14.5" font-weight="700" fill="#d6455d">거절: 「상대방이 나간 익명대화입니다.」</text>
+<line x1="734" y1="500" x2="226" y2="500" stroke="#3b6fd8" stroke-width="2.5" marker-end="url(#ab)" stroke-dasharray="7 5"/><text x="480" y="491" text-anchor="middle" font-size="14.5" font-weight="700" fill="#3b6fd8">조회 응답: roomStatus ENDED (이미 보낸 뒤)</text>
+<rect x="70.0" y="537.0" width="300" height="36" rx="8" fill="#fdecef" stroke="#d6455d"/><text x="220" y="564.0" text-anchor="middle" font-size="14.5" fill="#d6455d" font-weight="700">말풍선에 서버 거절 문구가 표시됨</text>
+</svg>
