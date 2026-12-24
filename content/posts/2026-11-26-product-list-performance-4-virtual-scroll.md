@@ -140,7 +140,11 @@ const [rowHeight, setRowHeight] = useState(() => lastMeasuredRowHeight);
 
 ## 첫 화면은 서버에서 그렸습니다
 
+<<<<<<< Updated upstream
 하나 더 지켜야 할 것이 있었습니다. 상품 목록의 첫 화면은 [서버에서 미리 그려서](https://needu-developer-team.github.io/tech-blog/posts/product-list-performance-extra-server-prefetch/) 보내고 있었는데, 가상 스크롤은 **스크롤 영역의 크기와 카드 폭**을 알아야 줄을 배치할 수 있습니다. 서버는 사용자의 화면 크기를 모르니 이 값을 알 수 없습니다.
+=======
+하나 더 지켜야 할 것이 있었습니다. 이전 작업에서 상품 목록의 첫 페이지를 서버에서 미리 조회해 그려 보내도록 바꿔, 첫 화면의 가장 큰 요소가 보이기까지의 시간(LCP)을 약 6.2초에서 2.1초로 줄여 두었습니다. 그런데 가상 스크롤은 **스크롤 영역의 크기와 카드 폭**을 알아야 줄을 배치할 수 있습니다. 서버는 사용자의 화면 크기를 모르니 이 값을 알 수 없습니다.
+>>>>>>> Stashed changes
 
 그래서 처음에는 두 단계로 나눠 그리도록 했습니다.
 
