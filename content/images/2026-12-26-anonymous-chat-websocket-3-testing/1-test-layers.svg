@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#191f28">두 가지 테스트로 나눠 확인했습니다</text>
+<rect x="30" y="58" width="340" height="300" rx="12" fill="#f9fafb" stroke="#e5e8eb"/>
+<text x="200" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">단위 테스트 · Vitest + MSW</text>
+<g font-size="13" text-anchor="middle">
+<rect x="60" y="108" width="280" height="40" rx="8" fill="#fff4f4"/><text x="200" y="133" fill="#4e5968">소켓 이벤트 → 직접 호출 (흉내)</text>
+<rect x="60" y="160" width="280" height="40" rx="8" fill="#e8f3ff" stroke="#3182f6"/><text x="200" y="185" fill="#1b64da" font-weight="700">복구 훅 · 전송 모듈 (실제 코드)</text>
+<rect x="60" y="212" width="280" height="40" rx="8" fill="#fff4f4"/><text x="200" y="237" fill="#4e5968">조회 API → MSW가 응답 (흉내)</text>
+<rect x="60" y="264" width="280" height="40" rx="8" fill="#fff4f4"/><text x="200" y="289" fill="#4e5968">시간 → 가짜 타이머로 당김</text>
+</g>
+<text x="200" y="336" text-anchor="middle" font-size="12" fill="#6b7684">순서와 타이밍을 원하는 대로 만들 수 있음</text>
+<rect x="390" y="58" width="340" height="300" rx="12" fill="#f9fafb" stroke="#e5e8eb"/>
+<text x="560" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#191f28">E2E 테스트 · Playwright</text>
+<g font-size="13" text-anchor="middle">
+<rect x="420" y="108" width="280" height="40" rx="8" fill="#e8f3ff" stroke="#3182f6"/><text x="560" y="133" fill="#1b64da" font-weight="700">Chrome 창 두 개 (계정 A, B)</text>
+<rect x="420" y="160" width="280" height="40" rx="8" fill="#e8f3ff" stroke="#3182f6"/><text x="560" y="185" fill="#1b64da" font-weight="700">프로덕션 빌드 + Caddy (HTTPS)</text>
+<rect x="420" y="212" width="280" height="40" rx="8" fill="#e8f3ff" stroke="#3182f6"/><text x="560" y="237" fill="#1b64da" font-weight="700">실제 BE · DB · WebSocket</text>
+<rect x="420" y="264" width="280" height="40" rx="8" fill="#fff4f4"/><text x="560" y="289" fill="#4e5968">끊김 · 응답 유실만 테스트가 만듦</text>
+</g>
+<text x="560" y="336" text-anchor="middle" font-size="12" fill="#6b7684">실제 서버의 순서와 응답을 그대로 확인함</text>
+<g font-size="12"><rect x="250" y="378" width="14" height="14" rx="3" fill="#e8f3ff" stroke="#3182f6"/><text x="270" y="390" fill="#4e5968">실제로 동작</text>
+<rect x="370" y="378" width="14" height="14" rx="3" fill="#fff4f4"/><text x="390" y="390" fill="#4e5968">테스트가 대신 만든 것</text></g>
+</svg>

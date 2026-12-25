@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif">
+<rect width="760" height="250" fill="#ffffff"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7684"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#191f28">작업마다 같은 순서로 확인했습니다</text>
+<g text-anchor="middle" font-size="13">
+<rect x="20" y="70" width="160" height="80" rx="10" fill="#f2f4f6"/><text x="100" y="102" font-weight="700" fill="#191f28">① 테스트 작성</text><text x="100" y="124" fill="#6b7684">기대하는 동작을 적음</text>
+<rect x="210" y="70" width="160" height="80" rx="10" fill="#fff4f4" stroke="#f04452"/><text x="290" y="102" font-weight="700" fill="#e42939">② 고치기 전 코드</text><text x="290" y="124" fill="#6b7684">실패하는지 확인</text>
+<rect x="400" y="70" width="160" height="80" rx="10" fill="#e8f3ff" stroke="#3182f6"/><text x="480" y="102" font-weight="700" fill="#1b64da">③ 코드 수정</text><text x="480" y="124" fill="#6b7684">제품 동작만 고침</text>
+<rect x="590" y="70" width="150" height="80" rx="10" fill="#e7f9f0" stroke="#12b886"/><text x="665" y="102" font-weight="700" fill="#0ca678">④ 전체 통과</text><text x="665" y="124" fill="#6b7684">기존 테스트 포함</text>
+</g>
+<g stroke="#6b7684" stroke-width="2"><line x1="180" y1="110" x2="206" y2="110" marker-end="url(#r)"/><line x1="370" y1="110" x2="396" y2="110" marker-end="url(#r)"/><line x1="560" y1="110" x2="586" y2="110" marker-end="url(#r)"/></g>
+<rect x="20" y="176" width="720" height="50" rx="10" fill="#f9fafb"/>
+<text x="380" y="206" text-anchor="middle" font-size="13" fill="#4e5968">②에서 통과해 버리는 테스트는 문제를 잡지 못하는 테스트입니다.</text>
+</svg>

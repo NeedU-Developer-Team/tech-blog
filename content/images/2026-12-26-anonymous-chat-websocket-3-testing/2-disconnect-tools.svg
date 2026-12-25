@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7684"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#191f28">routeWebSocket으로 클라이언트와 서버 사이에 끼어듭니다</text>
+<g text-anchor="middle" font-size="14" font-weight="700">
+<rect x="40" y="70" width="150" height="50" rx="10" fill="#e8f3ff" stroke="#3182f6"/><text x="115" y="100" fill="#1b64da">클라이언트</text>
+<rect x="305" y="70" width="150" height="50" rx="10" fill="#fff8e6" stroke="#ffc342"/><text x="380" y="100" fill="#191f28">테스트 중계</text>
+<rect x="570" y="70" width="150" height="50" rx="10" fill="#f2f4f6"/><text x="645" y="100" fill="#191f28">실제 서버</text>
+</g>
+<g stroke="#6b7684" stroke-width="2" fill="none"><path d="M190 88 L301 88" marker-end="url(#p)"/><path d="M455 88 L566 88" marker-end="url(#p)"/><path d="M566 104 L459 104" marker-end="url(#p)"/><path d="M301 104 L194 104" marker-end="url(#p)"/></g>
+<text x="380" y="148" text-anchor="middle" font-size="12" fill="#6b7684">평소에는 모든 메시지를 그대로 전달하고, 지시를 받으면 저장 확인 응답 하나만 다르게 처리함</text>
+<g font-size="13">
+<rect x="40" y="172" width="680" height="70" rx="10" fill="#f9fafb"/>
+<text x="60" y="200" font-weight="700" fill="#191f28">dropNextReceipt</text><text x="60" y="224" fill="#4e5968">서버는 저장했지만 확인 응답만 버림 → 연결은 그대로, 응답만 사라진 상황</text>
+<rect x="40" y="252" width="680" height="70" rx="10" fill="#f9fafb"/>
+<text x="60" y="280" font-weight="700" fill="#191f28">disconnectBeforeNextReceipt</text><text x="60" y="304" fill="#4e5968">확인 응답이 오는 순간 연결을 끊음 → 저장 직후, 응답 전에 끊긴 상황</text>
+<rect x="40" y="332" width="680" height="70" rx="10" fill="#f9fafb"/>
+<text x="60" y="360" font-weight="700" fill="#191f28">keepDisconnected / allowReconnect</text><text x="60" y="384" fill="#4e5968">다시 연결하려는 시도를 막아 두었다가 풀어 줌 → 끊긴 동안 상대가 방을 나가는 상황</text>
+</g>
+</svg>
